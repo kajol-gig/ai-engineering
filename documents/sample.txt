@@ -1,0 +1,5 @@
+Artificial Intelligence is a rapidly growing technology.
+It allows machines to perform tasks that normally require human intelligence.
+Machine learning is a subset of artificial intelligence.
+AI is used in healthcare, education, finance and transportation.
+Python is widely used for developing AI applications.
